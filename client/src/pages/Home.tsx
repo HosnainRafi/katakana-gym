@@ -34,7 +34,7 @@ import {
   type Word,
   words,
 } from "@/lib/learning-data";
-import { type DailyPassage } from "@/lib/daily-life-data";
+import { dailyPassages, type DailyPassage } from "@/lib/daily-life-data";
 import { DailyLifeLibrary, PassageReader } from "@/components/DailyLifeLibrary";
 import {
   accuracy,
@@ -429,9 +429,18 @@ function Shortcut({ keys, label }: { keys: string; label: string }) { return <di
 
 export default function Home() {
   const [progress, setProgress] = useState<ProgressSnapshot>(() => loadProgress());
-  const [view, setView] = useState<"dashboard" | "practice" | "library" | "reader">("dashboard");
-  const [kind, setKind] = useState<PracticeKind>("daily");
-  const [selectedPassage, setSelectedPassage] = useState<DailyPassage | null>(null);
+  const [view, setView] = useState<"dashboard" | "practice" | "library" | "reader">(() => {
+    const requested = new URLSearchParams(window.location.search).get("view");
+    return requested === "practice" || requested === "library" || requested === "reader" ? requested : "dashboard";
+  });
+  const [kind, setKind] = useState<PracticeKind>(() => {
+    const requested = new URLSearchParams(window.location.search).get("kind");
+    return requested === "characters" || requested === "words" || requested === "fearless" || requested === "sentences" || requested === "review" ? requested : "daily";
+  });
+  const [selectedPassage, setSelectedPassage] = useState<DailyPassage | null>(() => {
+    const params = new URLSearchParams(window.location.search);
+    return params.get("view") === "reader" ? dailyPassages.find((passage) => passage.id === params.get("passage")) ?? dailyPassages[0] : null;
+  });
   const [wordDrill, setWordDrill] = useState<Word[] | null>(null);
   const [settingsOpen, setSettingsOpen] = useState(false);
   const [mobileNavOpen, setMobileNavOpen] = useState(false);

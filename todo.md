@@ -6,4 +6,10 @@
 - [x] Build the Daily Life Japanese library, passage reader, audio, and read-aloud controls.
 - [x] Integrate library navigation, review visibility, and learning status in the dashboard.
 - [x] Validate desktop and mobile layouts, interaction flows, and TypeScript build.
-- [ ] Save the first complete release checkpoint and deliver the project.
+- [x] Save the first complete release checkpoint and deliver the project.
+
+## Public Release
+
+- [ ] Capture representative Katakana practice and Daily Life passage-reader views.
+- [ ] Create a new public GitHub repository and push the current project.
+- [ ] Deliver the visual preview and repository link.
