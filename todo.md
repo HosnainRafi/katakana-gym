@@ -10,6 +10,6 @@
 
 ## Public Release
 
-- [ ] Capture representative Katakana practice and Daily Life passage-reader views.
-- [ ] Create a new public GitHub repository and push the current project.
+- [x] Capture representative Katakana practice and Daily Life passage-reader views.
+- [x] Create a new public GitHub repository and push the current project.
 - [ ] Deliver the visual preview and repository link.
