@@ -1,0 +1,9 @@
+# Katakana Gym Delivery Checklist
+
+- [x] Review the remaining Daily Life Japanese passage requirements and category distribution.
+- [x] Create exactly 200 progressive original N5-level daily-life passages with reading metadata.
+- [x] Add local learned and difficult-passage state to the progress model.
+- [x] Build the Daily Life Japanese library, passage reader, audio, and read-aloud controls.
+- [x] Integrate library navigation, review visibility, and learning status in the dashboard.
+- [x] Validate desktop and mobile layouts, interaction flows, and TypeScript build.
+- [ ] Save the first complete release checkpoint and deliver the project.
