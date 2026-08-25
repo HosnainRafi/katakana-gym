@@ -13,3 +13,8 @@
 - [x] Capture representative Katakana practice and Daily Life passage-reader views.
 - [x] Create a new public GitHub repository and push the current project.
 - [ ] Deliver the visual preview and repository link.
+
+## Documentation
+
+- [x] Write a learner, developer, and AI contributor README.
+- [ ] Verify README commands and publish the documentation to GitHub.
