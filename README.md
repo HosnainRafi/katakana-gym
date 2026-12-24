@@ -48,7 +48,7 @@ For development and review, the app also supports direct query-based previews:
 
 These routes are useful for visual QA. Normal learner navigation stays inside the app.
 
-## Run the project locally
+## How to run
 
 ### Requirements
 
